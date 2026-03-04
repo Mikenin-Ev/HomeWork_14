@@ -10,6 +10,7 @@ public class Main {
         Book aFireUponTheDeep = new Book("Пламя над бездной", vernorVinge, 1992);
         Book neuromancer = new Book("Нейромант", williamGibson, 1984);
 
+
         System.out.println(hyperion.getTitle() + " " + hyperion.getAuthor().getFirstName() + " "
                 + hyperion.getAuthor().getLastName() + " " + hyperion.getPublicationYer());
         System.out.println(aFireUponTheDeep.getTitle() + " " + aFireUponTheDeep.getAuthor().getFirstName()
